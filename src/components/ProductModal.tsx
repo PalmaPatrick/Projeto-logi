@@ -1,6 +1,7 @@
 import {
   Dialog,
   DialogContent,
+  DialogDescription,
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
@@ -24,6 +25,9 @@ export const ProductModal = ({ product, open, onClose }: ProductModalProps) => {
           <DialogTitle className="text-2xl font-bold text-foreground">
             {product.name}
           </DialogTitle>
+          <DialogDescription className="sr-only">
+            Detalhes completos do produto {product.name}
+          </DialogDescription>
           <Button
             variant="ghost"
             size="icon"
